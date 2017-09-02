@@ -1,0 +1,1 @@
+Una **palabra o expresión reservada** es una palabra, frase o expresión que se utiliza frecuentemente en alemán, y que son utilizadas por los usuarios de la aplicación TerminKalender. De ahí que se realiza una búsqueda de las mismas para las estadísticas.
