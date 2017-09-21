@@ -8,8 +8,8 @@ En la aplicación, estas actividades se colorean de color verde o rojo según si
 
 En los dos primeros casos, la actividad se colorearía de color rojo en la aplicación, mientras que en último caso, de color verde. 
 
-Una <span style="color:green">*actividad acordada*</span> es aquella colocada en la agenda por todos los participantes y, además, con los mismos atributos concretos.
+Una **actividad acordada** es aquella colocada en la agenda por todos los participantes y, además, con los mismos atributos concretos.
 
-Una <span style="color:red">*actividad mal acordada*</span> es aquella colocada en la agenda por todos los participantes, pero con atributos concretos distintos.
+Una **actividad mal acordada** es aquella colocada en la agenda por todos los participantes, pero con atributos concretos distintos.
 
-Una <span style="color:red">*actividad pendiente de respuesta*</span> es aquella que no ha sido colocada por todos los participantes de la actividad.
+Una **actividad pendiente de respuesta** es aquella que no ha sido colocada por todos los participantes de la actividad.
